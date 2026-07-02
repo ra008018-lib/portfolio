@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meu portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Meu Primeiro Portfolio</h1>
+        <nav>
+            <ul class="nav-ul">
+           <li><a href="#apresentacao">Apresentaçao</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+           <li><a href="#projetos">Projetos</a></li>
+           <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="apresentacao">
+            <img src="minha_imagem.jpeg" alt="minha foto">
+            
+            <h1>Pedro Lucas Narciso Soares</h1>
+            <p>sou um estudante no primeiro periodo do curso de sistemas de informação e vos apresento meu primeiro portfolio na web</p>
+        </section>
+        <section id="habilidades">
+            <h1>Minhas habilidades</h1>
+            <ul>
+                <li>experiencia com formataçao de computadores</li>
+                <li>conhecimento basico de informatica</li>
+                <li>conhecimento basico em python</li>
+                <li>conhecimento basico em java script</li>
+                <li>experiente em manutençao e montagem de hardware de computadores</li>
+            </ul>
+            <hr>
+        </section>
+        <section id="projetos">
+            <h1>Projetos</h1>
+            <p>aqui apresento um trabalho sobre a tabela verdade, feito por mim e meus colegas da faculdade com a intençao de fazer uma ferramenta onde o usuario entrega uma tabela verdade e recebe seu resultado</p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/dCdAGaX5Twg?si=mj72j3QOSM4fVpj3" title="projeto tabela verdade" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <a href="https://youtu.be/dCdAGaX5Twg?si=yzWJmhz8x6nX7pVC">link do projeto</a>
+            <hr>
+        </section>
+        <section id="contato">
+            <h1>Para contato</h1>
+            <form id="formulario">
+                <label for="nome">Nome:</label>
+                <input type="text" id="name" placeholder="seu nome" required>
+                
+                <label for="email">E-mail:</label>
+                <input type="email" id="emailzera" placeholder="seu e-mail" required>
+                <button id="btao">Enviar</button>
+                <p id="msg"></p>
+                </form>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
